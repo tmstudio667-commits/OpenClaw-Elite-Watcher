@@ -1,0 +1,5 @@
+# OpenClaw Elite Watcher
+- Purpose: Monitor OpenClaw core developers.
+- Target: steipete, openclaw repository.
+- Mode: Autonomous summarization.
+- Manager: System Architect Zero (Lobster-Protocol-One).
